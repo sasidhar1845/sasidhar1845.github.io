@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sasidhar M | Data Science Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:#0f172a;
+color:#e5e7eb;
+line-height:1.7;
+}
+
+/* Navigation */
+
+nav{
+background:#020617;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin:15px;
+font-weight:500;
+text-decoration:none;
+}
+
+nav a:hover{
+color:#60a5fa;
+}
+
+/* Header */
+
+header{
+padding:70px 20px;
+text-align:center;
+background:linear-gradient(135deg,#2563eb,#1e40af);
+}
+
+header h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+header p{
+font-size:1.2rem;
+margin-top:12px;
+max-width:700px;
+margin-left:auto;
+margin-right:auto;
+line-height:1.6;
+}
+
+/* Sections */
+
+section{
+padding:60px 20px;
+max-width:1000px;
+margin:auto;
+line-height:1.7;
+}
+
+h2{
+color:#60a5fa;
+border-bottom:2px solid #1e3a8a;
+display:inline-block;
+padding-bottom:5px;
+margin-bottom:20px;
+}
+
+/* Cards */
+
+/* Skills & Projects Grid */
+
+.skills, .projects{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+gap:30px;
+margin-top:25px;
+}
+
+/* Cards */
+
+.card{
+background:#020617;
+padding:20px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+transition:0.3s;
+
+display:flex;
+flex-direction:column;
+}
+
+/* Card Hover Effect */
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* Buttons */
+
+.btn{
+display:inline-block;
+margin-top:10px;
+background:#2563eb;
+padding:8px 14px;
+border-radius:6px;
+color:#ffffff !important;
+font-weight:600;
+text-decoration:none;
+font-size:14px;
+}
+
+.btn:visited{
+color:#ffffff !important;
+}
+
+.btn:hover{
+background:#1d4ed8;
+transform:scale(1.05);
+}
+
+.card-buttons{
+margin-top:auto;
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+font-size:14px;
+color:#9ca3af;
+}
+
+a{
+color:#4da3ff;
+}
+
+a:visited{
+color:#4da3ff;
+}
+
+.social-icons{
+  margin-top:18px;
+}
+
+.social-icons a{
+  color:white;
+  font-size:26px;
+  margin:0 14px;
+  transition:transform 0.2s ease, color 0.2s ease;
+}
+
+.social-icons a:hover{
+  color:#93c5fd;
+  transform:scale(1.25);
+}
+
+.projects{
+align-items:stretch;
+}
+
+.card p{
+color:#cbd5f5;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#resume">Resume</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- Header -->
+
+<header>
+<h1>Sasidhar M</h1>
+
+<p>M.Sc Data Science Student | Data Analyst | Machine Learning Enthusiast</p>
+
+<p>Passionate about building data-driven solutions using Python, Data Analysis, and Machine Learning.</p>
+
+<div class="social-icons">
+<a href="https://github.com/sasidhar1845" target="_blank"><i class="fab fa-github"></i></a>
+<a href="https://linkedin.com/in/sasidhar-m-2901b82b1" target="_blank"><i class="fab fa-linkedin"></i></a>
+<a href="mailto:sasidhar2003m@gmail.com"><i class="fas fa-envelope"></i></a>
+</div>
+
+</header>
+
+<!-- About -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am currently pursuing an M.Sc in Data Science with a background in Mathematics.
+I am passionate about Data Analysis, Machine Learning, and Artificial Intelligence.
+
+I enjoy working with Python to analyze data, build predictive models, and extract
+meaningful insights that support data-driven decision-making.
+</p>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="card">
+<h3>Programming</h3>
+<p>Python, SQL</p>
+</div>
+
+<div class="card">
+<h3>Data Analysis & Libraries</h3>
+<p>Pandas, NumPy, Statistics</p>
+</div>
+
+<div class="card">
+<h3>Machine Learning</h3>
+<p>Regression, Classification, Model Evaluation</p>
+</div>
+
+<div class="card">
+<h3>Data Visualization</h3>
+<p>Matplotlib, Seaborn, Power BI, Tableau</p>
+</div>
+
+<div class="card">
+<h3>Tools</h3>
+<p>Jupyter Notebook, Git, Streamlit, Microsoft Excel</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>IPL Score Prediction</h3>
+
+<p>
+Machine learning model predicting IPL first-innings scores using historical match data.
+<br>
+Tools: Python, Pandas, Scikit-Learn, Random Forest
+</p>
+
+<div class="card-buttons">
+<a class="btn" href="https://ipl-score-prediction-j091.onrender.com" target="_blank">Live Demo</a>
+<a class="btn" href="https://github.com/sasidhar1845/ipl-score-prediction" target="_blank">GitHub</a>
+</div>
+
+</div>
+
+<div class="card">
+<h3>MindScan AI - Mental Health Prediction</h3>
+
+<p>
+Machine learning system that predicts mental health conditions based on user inputs using trained classification models.
+<br>
+Tools: Python, Pandas, Scikit-Learn, Streamlit, Decision Tree Classifier
+</p>
+
+<div class="card-buttons">
+<a class="btn" href="https://mindscan-ai-pro.streamlit.app" target="_blank">Live Demo</a>
+<a class="btn" href="https://github.com/sasidhar1845/mindscan-ai-mental-health-prediction" target="_blank">GitHub</a>
+</div>
+
+</div>
+
+<div class="card">
+<h3>Rice Leaf Disease Prediction</h3>
+
+<p>
+Deep learning model to identify rice leaf diseases using image classification.
+<br>
+Tools: Python, TensorFlow, CNN, OpenCV
+</p>
+
+<div class="card-buttons">
+<a class="btn" href="https://github.com/sasidhar1845/rice-leaf-disease-prediction" target="_blank">GitHub</a>
+</div>
+
+</div>
+
+<div class="card">
+<h3>FIFA 20 Player Performance Analysis</h3>
+
+<p>
+Exploratory data analysis on FIFA 20 dataset to analyze player performance.
+<br>
+Tools: Python, Pandas, Matplotlib, Seaborn
+</p>
+
+<div class="card-buttons">
+<a class="btn" href="https://github.com/sasidhar1845/fifa20-player-data-analysis" target="_blank">GitHub</a>
+</div>
+
+</div>
+
+<div class="card">
+<h3>Customer Transaction Prediction</h3>
+
+<p>
+Machine learning model used to predict customer transactions.
+<br>
+Tools: Python, Pandas, Scikit-Learn, Logistic Regression
+</p>
+
+<div class="card-buttons">
+<a class="btn" href="https://github.com/sasidhar1845/customer-transaction-prediction" target="_blank">GitHub</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="resume">
+
+<h2>Resume</h2>
+
+<p>Download my resume to learn more about my education, skills, and projects.</p>
+
+<a href="resume.pdf" class="btn" download>
+Download My Resume
+</a>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>Email: <a href="mailto:sasidhar2003m@gmail.com">sasidhar2003m@gmail.com</a></p>
+
+<p>Phone: <a href="tel:+917200446076">+91 7200446076</a></p>
+
+<p>Location: Chennai, India</p>
+
+<p>
+LinkedIn:
+<a href="https://www.linkedin.com/in/sasidhar-m-2901b82b1" target="_blank">
+linkedin.com/in/sasidhar-m-2901b82b1
+</a>
+</p>
+
+<p>
+GitHub:
+<a href="https://github.com/sasidhar1845" target="_blank">
+github.com/sasidhar1845
+</a>
+</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Sasidhar M | Data Science Portfolio</p>
+
+</footer>
+
+</body>
+</html>
